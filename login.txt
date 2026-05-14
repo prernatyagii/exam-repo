@@ -1,2 +1,3 @@
 Login Page Created 
 Added email field 
+Added password field 
